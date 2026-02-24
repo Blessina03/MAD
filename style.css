@@ -1,0 +1,121 @@
+/* 
+/* =================== Global Styles =================== */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fff9f5;
+    color: #333;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #d32f2f; /* Red for appetite stimulation */
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+nav a:hover {
+    color: #ffeb3b; /* Yellow hover */
+}
+
+/* Headings */
+h1, h2 {
+    color: #c21807;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Menu Items */
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.menu-item {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 4px solid #ff6f00;
+}
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.menu-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Buttons */
+button, .btn {
+    background-color: #d32f2f;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+button:hover, .btn:hover {
+    background-color: #b71c1c;
+    transform: scale(1.05);
+}
+
+/* Feedback Section */
+.feedback {
+    background-color: #fff3e0;
+    padding: 20px;
+    margin: 20px;
+    border-left: 5px solid #ff9800;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #d32f2f;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Links */
+a {
+    color: #d32f2f;
+}
+a:hover {
+    color: #ff6f00;
+} 
+
+/* Keep homepage tagline centered */
+body#index-page h2 {
+    text-align: center !important;
+    margin-left: 0 !important;
+}
+
+/* Move only menu titles to the left */
+body#menu-page h2 {
+    text-align: left !important;
+    margin-left: 15px !important;
+}
+
+

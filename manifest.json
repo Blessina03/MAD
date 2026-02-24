@@ -1,0 +1,22 @@
+{
+    "name":"Chef's Kitchen App",
+    "short_name":"Chef's Kitchen",
+    "start_url":"/index.html",
+    "display":"standalone",
+    "background_color":"#FFE902",
+    "theme_color":"#FFE902",
+    "orientation":"portrait-primary",
+    "icons":[
+        {
+            "src":"image.png",
+            "type":"image/png",
+            "sizes":"72x72"
+        },
+{
+            "src":"image1.png",
+            "type":"image/png",
+            "sizes":"144x144",
+            "purpose":"any"
+        }
+    ]
+}
